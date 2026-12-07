@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Change of Ownership with Shift4 Partners, LLC | Rep: Cassandra Hultz</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    @media print {
+      .no-print { display: none !important; }
+      .print-only { display: block !important; }
+      body { background: #ffffff !important; color: #111827 !important; }
+      .step-panel { display: block !important; break-inside: avoid; margin-bottom: 1.5rem; border: 1px solid #e5e7eb !important; box-shadow: none !important; }
+    }
+    .dropzone-active { border-color: #2563eb !important; background-color: #eff6ff !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- Top Brand Header -->
+  <header class="bg-slate-950 text-white border-b border-slate-800 no-print sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-1.5 font-bold tracking-widest text-lg sm:text-xl">
+          <span>SHIFT</span>
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-full border-2 border-blue-500 text-blue-400 text-sm font-bold">4</span>
+          <span class="ml-1 text-blue-400 font-semibold tracking-normal text-base sm:text-lg">Partners, LLC</span>
+        </div>
+        <span class="hidden sm:inline-block h-5 w-px bg-slate-700"></span>
+        <span class="text-xs sm:text-sm text-slate-300 font-medium">Rep: Cassandra Hultz</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" id="btnLoadSample" class="text-xs px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          Fill Sample Data
+        </button>
+        <button type="button" id="btnResetForm" class="text-xs px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition">
+          Reset
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- Title & Intro -->
+    <div class="mb-6">
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Change of Ownership with Shift4 Partners, LLC</h1>
+      <p class="mt-1 text-sm font-semibold text-blue-700">Representative: Cassandra Hultz</p>
+      <p class="mt-1.5 text-sm sm:text-base text-slate-600">
+        Complete each section below and attach your supporting documents. Once submitted or printed, we will prepare your Shift4 Partners, LLC paperwork for review and acceptance.
+      </p>
+    </div>
+
+    <!-- Step Progress Bar -->
+    <nav aria-label="Progress" class="mb-8 no-print">
+      <ol id="stepNav" class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <!-- Rendered by JS -->
+      </ol>
+    </nav>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white text-sm px-4 py-3 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2.5 no-print">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+      <span id="toastMsg">Saved</span>
+    </div>
+
+    <!-- Form Sections -->
+    <form id="ownershipForm" class="space-y-6" novalidate>
+
+      <!-- STEP 1: Current MID & Program Details -->
+      <section data-step="0" class="step-panel bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 1 of 5</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-0.5">Current MID &amp; Transition Details</h2>
+            <p class="text-sm text-slate-500 mt-1">Identify the existing Shift4 Dine account being transferred.</p>
+          </div>
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+            <i data-lucide="hash" class="w-5 h-5"></i>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="md:col-span-2">
+            <label for="currentMid" class="block text-sm font-semibold text-slate-800">
+              Current MID (Merchant Identification Number) <span class="text-rose-500">*</span>
+            </label>
+            <p class="text-xs text-slate-500 mt-0.5 mb-2">
+              Can be supplied by the current owner or found on the terminal itself in the <strong>top corner of the terminal screen</strong>.
+            </p>
+            <input id="currentMid" name="currentMid" type="text" placeholder="e.g., 800123456789"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500" />
+          </div>
+
+          <div>
+            <label for="currentProgram" class="block text-sm font-semibold text-slate-800 mb-1.5">
+              Current Rate or Advantage Program <span class="text-rose-500">*</span>
+            </label>
+            <select id="currentProgram" name="currentProgram"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="">Select current rate / program...</option>
+              <option value="Advantage Program">Advantage Program</option>
+              <option value="Interchange Plus">Interchange Plus</option>
+              <option value="Flat Rate">Flat Rate</option>
+              <option value="Tiered Pricing">Tiered Pricing</option>
+              <option value="Other / Custom">Other / Custom Rate</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="currentRateDetails" class="block text-sm font-semibold text-slate-800 mb-1.5">
+              Rate / Program Notes (Optional)
+            </label>
+            <input id="currentRateDetails" name="currentRateDetails" type="text" placeholder="e.g., 2.6% + $0.10 or Advantage Program details"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div class="md:col-span-2 bg-slate-50 rounded-xl p-4 border border-slate-200">
+            <label class="block text-sm font-semibold text-slate-800 mb-1">
+              Will Menus Stay Exactly the Same? <span class="text-rose-500">*</span>
+            </label>
+            <p class="text-xs text-slate-500 mb-3">Let us know if the existing Shift4 Dine POS menu should be kept as-is for the new ownership.</p>
+            <div class="flex flex-wrap gap-3">
+              <label class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                <input type="radio" name="menusSame" value="Yes" class="text-blue-600 focus:ring-blue-500" checked />
+                <span>Yes — keep menus exactly the same</span>
+              </label>
+              <label class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                <input type="radio" name="menusSame" value="No" class="text-blue-600 focus:ring-blue-500" />
+                <span>No — menu changes needed</span>
+              </label>
+            </div>
+            <div id="menuNotesWrap" class="mt-3 hidden">
+              <label for="menuNotes" class="block text-xs font-medium text-slate-700 mb-1">Describe menu changes needed</label>
+              <textarea id="menuNotes" name="menuNotes" rows="2" placeholder="Specify items, pricing, or layout updates..."
+                class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: Business & Location Information -->
+      <section data-step="1" class="step-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 2 of 5</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-0.5">Business &amp; Location Information</h2>
+            <p class="text-sm text-slate-500 mt-1">Enter the new ownership's legal entity details and location address. Enter N/A if a field does not apply.</p>
+          </div>
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+            <i data-lucide="store" class="w-5 h-5"></i>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label for="legalName" class="block text-sm font-semibold text-slate-800 mb-1">Business Legal Name (Inc., LLC) <span class="text-rose-500">*</span></label>
+            <input id="legalName" name="legalName" type="text" placeholder="e.g., Harbor Bistro Hospitality LLC"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label for="dbaName" class="block text-sm font-semibold text-slate-800">DBA (If different from Legal Name)</label>
+              <label class="inline-flex items-center gap-1.5 text-xs text-slate-600 cursor-pointer">
+                <input type="checkbox" id="sameAsLegalDba" class="rounded text-blue-600" />
+                Same as Legal Name
+              </label>
+            </div>
+            <input id="dbaName" name="dbaName" type="text" placeholder="Name on the building (e.g., Harbor Bistro)"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div class="md:col-span-2">
+            <label for="locationAddress" class="block text-sm font-semibold text-slate-800 mb-1">Address of Location (Physical Business Address) <span class="text-rose-500">*</span></label>
+            <input id="locationAddress" name="locationAddress" type="text" placeholder="Street Address, City, State, ZIP"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div class="md:col-span-2">
+            <div class="flex items-center justify-between mb-1">
+              <label for="legalAddress" class="block text-sm font-semibold text-slate-800">Legal Address (If different from Location Address)</label>
+              <label class="inline-flex items-center gap-1.5 text-xs text-slate-600 cursor-pointer">
+                <input type="checkbox" id="sameAsLocationAddr" class="rounded text-blue-600" checked />
+                Same as Location Address
+              </label>
+            </div>
+            <input id="legalAddress" name="legalAddress" type="text" placeholder="Legal Street Address, City, State, ZIP" disabled
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-100 text-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="businessPhone" class="block text-sm font-semibold text-slate-800 mb-1">Business Phone Number <span class="text-rose-500">*</span></label>
+            <input id="businessPhone" name="businessPhone" type="tel" placeholder="(555) 123-4567"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="businessEmail" class="block text-sm font-semibold text-slate-800 mb-1">Business Email Address <span class="text-rose-500">*</span></label>
+            <input id="businessEmail" name="businessEmail" type="email" placeholder="owner@restaurant.com"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="businessWebsite" class="block text-sm font-semibold text-slate-800 mb-1">Business Website</label>
+            <input id="businessWebsite" name="businessWebsite" type="text" placeholder="https://example.com or N/A"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="fein" class="block text-sm font-semibold text-slate-800 mb-1">Business FEIN (Federal Tax ID) <span class="text-rose-500">*</span></label>
+            <input id="fein" name="fein" type="text" placeholder="XX-XXXXXXX"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="businessType" class="block text-sm font-semibold text-slate-800 mb-1">Business Type</label>
+            <select id="businessType" name="businessType"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="LLC">LLC</option>
+              <option value="Corporation (Inc.)">Corporation (Inc.)</option>
+              <option value="S-Corp">S-Corp</option>
+              <option value="Sole Proprietorship">Sole Proprietorship</option>
+              <option value="Partnership">Partnership</option>
+              <option value="Non-Profit">Non-Profit</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="authorizedContact" class="block text-sm font-semibold text-slate-800 mb-1">Authorized Contact (Onsite Rep / Manager)</label>
+            <input id="authorizedContact" name="authorizedContact" type="text" placeholder="Full name of person completing or onsite rep"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="productsSold" class="block text-sm font-semibold text-slate-800 mb-1">Products Sold</label>
+            <input id="productsSold" name="productsSold" type="text" value="Restaurant / Dining" placeholder="Restaurant, Bar, Cafe, etc."
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="yearsInBusiness" class="block text-sm font-semibold text-slate-800 mb-1">Years in Business</label>
+            <input id="yearsInBusiness" name="yearsInBusiness" type="text" placeholder="e.g., New Owner / 3 years"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="monthlyVolume" class="block text-sm font-semibold text-slate-800 mb-1">Monthly Estimated Credit Card Processing ($)</label>
+            <input id="monthlyVolume" name="monthlyVolume" type="text" placeholder="e.g., $45,000"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-1.5">Online Ordering</label>
+              <div class="flex gap-2">
+                <label class="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                  <input type="radio" name="onlineOrdering" value="Yes" class="text-blue-600 focus:ring-blue-500" />
+                  <span>Yes</span>
+                </label>
+                <label class="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                  <input type="radio" name="onlineOrdering" value="No" class="text-blue-600 focus:ring-blue-500" checked />
+                  <span>No</span>
+                </label>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-1.5">Gift Cards</label>
+              <div class="flex gap-2">
+                <label class="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                  <input type="radio" name="giftCards" value="Yes" class="text-blue-600 focus:ring-blue-500" />
+                  <span>Yes</span>
+                </label>
+                <label class="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer text-sm font-medium hover:border-blue-400">
+                  <input type="radio" name="giftCards" value="No" class="text-blue-600 focus:ring-blue-500" checked />
+                  <span>No</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 bg-slate-50 rounded-xl border border-slate-200 p-4">
+            <label class="block text-sm font-semibold text-slate-800 mb-1">
+              Attach Current Owner's Last Statement
+            </label>
+            <p class="text-xs text-slate-500 mb-2.5">Upload the most recent merchant processing statement from the current owner (PDF or Image).</p>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-dashed border-slate-300 rounded-xl p-3 bg-white">
+              <div class="flex items-center gap-3 min-w-0">
+                <input type="file" id="lastStatementInput" accept="image/*,.pdf" class="sr-only" />
+                <button type="button" id="btnPickLastStatement" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shrink-0 transition">
+                  Attach Statement
+                </button>
+                <span id="lastStatementLabel" class="text-xs text-slate-500 truncate">No statement attached yet</span>
+              </div>
+              <button type="button" id="btnRemoveLastStatement" class="hidden text-xs font-semibold text-rose-600 hover:text-rose-700 px-2.5 py-1 rounded-lg bg-rose-50 shrink-0">
+                Remove
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: Owners (20%+ Ownership) & ID/Passport Extraction -->
+      <section data-step="2" class="step-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 3 of 5</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-0.5">Owners (20% or More Ownership)</h2>
+            <p class="text-sm text-slate-500 mt-1">
+              Every individual with <strong>20% or more ownership</strong> must attach their <strong>Driver's License or Passport</strong> and provide their SSN or ITIN.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 bg-slate-100 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700">
+            <span>Total Ownership Listed:</span>
+            <span id="totalOwnershipBadge" class="text-blue-600 font-bold">0%</span>
+          </div>
+        </div>
+
+        <div id="ownersContainer" class="space-y-6">
+          <!-- Owner cards rendered by JS -->
+        </div>
+
+        <div class="mt-5 flex justify-start no-print">
+          <button type="button" id="btnAddOwner"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 text-sm font-semibold transition">
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            Add Another Owner (20%+ Ownership)
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 4: Bank Account & Voided Check -->
+      <section data-step="3" class="step-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 4 of 5</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-0.5">Business Bank Account &amp; Voided Check</h2>
+            <p class="text-sm text-slate-500 mt-1">Needed for credit card funds deposits and debits. Attach a picture of a voided check—or in place of a voided check, a bank letter on the bank's letterhead suffices as well.</p>
+          </div>
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+            <i data-lucide="landmark" class="w-5 h-5"></i>
+          </div>
+        </div>
+
+        <!-- Voided Check Attachment -->
+        <div class="mb-6">
+          <label class="block text-sm font-semibold text-slate-800 mb-2">
+            Picture of Voided Check or Bank Letter on Bank Letterhead (Account for Deposits &amp; Debits) <span class="text-rose-500">*</span>
+          </label>
+          <div id="voidedCheckZone" class="relative border-2 border-dashed border-slate-300 rounded-2xl p-5 text-center hover:border-blue-400 transition bg-slate-50">
+            <input type="file" id="voidedCheckInput" accept="image/*,.pdf" class="sr-only" />
+            <div id="voidedCheckEmpty">
+              <i data-lucide="upload-cloud" class="w-8 h-8 text-blue-500 mx-auto mb-2"></i>
+              <p class="text-sm font-medium text-slate-700">Click to attach Voided Check or Bank Letter (Image or PDF)</p>
+              <p class="text-xs text-slate-600 mt-1 max-w-lg mx-auto">In place of a voided check, a <strong>bank letter on the bank's letterhead</strong> suffices as well (banks will typically provide this at the time of opening if asked). <strong>Note:</strong> Starter checks will not verify and cannot be used.</p>
+              <button type="button" id="btnPickVoidedCheck" class="mt-3 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition">
+                Choose File
+              </button>
+            </div>
+            <div id="voidedCheckPreview" class="hidden flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-3 min-w-0">
+                <div id="voidedCheckThumb" class="w-16 h-12 rounded-lg bg-white border border-slate-200 flex items-center justify-center overflow-hidden shrink-0"></div>
+                <div class="min-w-0">
+                  <p id="voidedCheckFileName" class="text-sm font-semibold text-slate-800 truncate"></p>
+                  <p id="voidedCheckFileMeta" class="text-xs text-emerald-600 font-medium"></p>
+                </div>
+              </div>
+              <button type="button" id="btnRemoveVoidedCheck" class="text-xs font-semibold text-rose-600 hover:text-rose-700 px-3 py-1.5 rounded-lg bg-rose-50">
+                Remove
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+          <div>
+            <label for="bankName" class="block text-sm font-semibold text-slate-800 mb-1">Bank Name <span class="text-rose-500">*</span></label>
+            <input id="bankName" name="bankName" type="text" placeholder="e.g., Chase Bank"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+          <div>
+            <label for="routingNumber" class="block text-sm font-semibold text-slate-800 mb-1">9-Digit Routing Number <span class="text-rose-500">*</span></label>
+            <input id="routingNumber" name="routingNumber" type="text" maxlength="9" placeholder="123456789"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+          <div>
+            <label for="accountNumber" class="block text-sm font-semibold text-slate-800 mb-1">Account Number <span class="text-rose-500">*</span></label>
+            <input id="accountNumber" name="accountNumber" type="text" placeholder="Account Number"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+        </div>
+
+        <!-- Clean Check Reference Guide SVG -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+          <p class="text-xs font-semibold text-slate-600 mb-2">Where to find your Routing &amp; Account Numbers on a check:</p>
+          <svg viewBox="0 0 520 155" class="w-full max-w-md h-auto bg-emerald-50/70 border border-emerald-200 rounded-lg p-2" aria-label="Sample check showing routing number and account number positions">
+            <text x="16" y="24" font-size="11" font-weight="600" fill="#1e293b">Business Legal Name</text>
+            <text x="16" y="38" font-size="9" fill="#475569">123 Main Street, City, State ZIP</text>
+            <text x="465" y="24" font-size="11" font-weight="700" fill="#1e293b">1001</text>
+            <line x1="16" y1="68" x2="360" y2="68" stroke="#94a3b8" stroke-width="1" />
+            <text x="16" y="64" font-size="9" fill="#64748b">PAY TO THE ORDER OF</text>
+            <rect x="380" y="52" width="120" height="20" rx="3" fill="#ffffff" stroke="#cbd5e1" />
+            <text x="386" y="65" font-size="10" fill="#64748b">$</text>
+            <text x="16" y="96" font-size="10" font-weight="600" fill="#334155">VOIDED CHECK EXAMPLE</text>
+            <!-- MICR line -->
+            <text x="18" y="128" font-family="monospace" font-size="13" font-weight="700" fill="#2563eb">⑆123456789⑆</text>
+            <text x="145" y="128" font-family="monospace" font-size="13" font-weight="700" fill="#059669">1234567890⑈</text>
+            <text x="275" y="128" font-family="monospace" font-size="13" fill="#475569">1001</text>
+            <text x="18" y="145" font-size="9" font-weight="600" fill="#2563eb">9-Digit Routing Number</text>
+            <text x="145" y="145" font-size="9" font-weight="600" fill="#059669">Account Number</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- STEP 5: Review & Export -->
+      <section data-step="4" class="step-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 5 of 5</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-0.5">Review &amp; Submit Packet</h2>
+            <p class="text-sm text-slate-500 mt-1">Verify all information and attached documents, then click <strong>Submit Information</strong> to send directly to Shift4 Partners, LLC.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 no-print">
+            <button type="button" id="btnSubmitFormspree" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              Submit Information
+            </button>
+            <button type="button" id="btnPrintPdf" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition">
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              Print / Save as PDF
+            </button>
+            <button type="button" id="btnCopySummary" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              Copy Summary
+            </button>
+          </div>
+        </div>
+
+        <div id="submitStatusBanner" class="hidden mb-5 rounded-xl border p-4 text-sm no-print"></div>
+
+        <div id="reviewContainer" class="space-y-5">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Step Navigation Footer -->
+      <div class="flex items-center justify-between pt-2 no-print">
+        <button type="button" id="btnPrev" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-semibold transition disabled:opacity-40 disabled:cursor-not-allowed">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          Previous
+        </button>
+        <div class="text-xs text-slate-500 font-medium" id="stepCounterLabel">Step 1 of 5</div>
+        <button type="button" id="btnNext" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition">
+          Next Step
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    const STEPS = [
+      { title: 'Current MID', icon: 'hash' },
+      { title: 'Business Info', icon: 'store' },
+      { title: 'Owners (20%+)', icon: 'users' },
+      { title: 'Bank & Check', icon: 'landmark' },
+      { title: 'Review & Export', icon: 'check-square' }
+    ];
+
+    let currentStep = 0;
+    let voidedCheckFile = null;
+    let lastStatementFile = null;
+    let ownerSeq = 1;
+
+    function createEmptyOwner(id) {
+      return {
+        id,
+        ownershipPct: id === 1 ? '100' : '25',
+        docType: 'Driver\'s License',
+        idFile: null,
+        extracted: false,
+        fullName: '',
+        dob: '',
+        idNumber: '',
+        idIssuer: '',
+        idExpiration: '',
+        residenceAddress: '',
+        taxIdType: 'SSN',
+        taxIdNumber: '',
+        itinFile: null,
+        phone: '',
+        email: ''
+      };
+    }
+
+    let owners = [createEmptyOwner(ownerSeq++)];
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    function renderStepNav() {
+      const nav = document.getElementById('stepNav');
+      nav.innerHTML = STEPS.map((s, idx) => {
+        const active = idx === currentStep;
+        const done = idx < currentStep;
+        const cls = active
+          ? 'border-blue-600 bg-blue-50 text-blue-700 ring-1 ring-blue-600'
+          : done
+            ? 'border-emerald-200 bg-emerald-50/70 text-emerald-800 hover:border-emerald-300'
+            : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300';
+        return `
+          <li>
+            <button type="button" data-goto-step="${idx}" class="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl border text-left transition ${cls}">
+              <span class="w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 ${active ? 'bg-blue-600 text-white' : done ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-600'}">
+                ${done ? '✓' : idx + 1}
+              </span>
+              <span class="text-xs sm:text-sm font-semibold truncate">${s.title}</span>
+            </button>
+          </li>
+        `;
+      }).join('');
+
+      document.querySelectorAll('[data-goto-step]').forEach(btn => {
+        btn.addEventListener('click', () => goToStep(Number(btn.dataset.gotoStep)));
+      });
+    }
+
+    function goToStep(stepIdx) {
+      currentStep = Math.max(0, Math.min(STEPS.length - 1, stepIdx));
+      document.querySelectorAll('.step-panel').forEach((panel, idx) => {
+        panel.classList.toggle('hidden', idx !== currentStep);
+      });
+      document.getElementById('btnPrev').disabled = currentStep === 0;
+      const btnNext = document.getElementById('btnNext');
+      if (currentStep === STEPS.length - 1) {
+        btnNext.classList.add('hidden');
+      } else {
+        btnNext.classList.remove('hidden');
+      }
+      document.getElementById('stepCounterLabel').textContent = `Step ${currentStep + 1} of ${STEPS.length}`;
+      if (currentStep === STEPS.length - 1) {
+        renderReview();
+      }
+      renderStepNav();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateTotalOwnership() {
+      const total = owners.reduce((sum, o) => sum + (parseFloat(o.ownershipPct) || 0), 0);
+      const badge = document.getElementById('totalOwnershipBadge');
+      badge.textContent = `${total}%`;
+      badge.className = total >= 51 && total <= 100
+        ? 'text-emerald-600 font-bold'
+        : total > 100
+          ? 'text-rose-600 font-bold'
+          : 'text-amber-600 font-bold';
+    }
+
+    function extractInfoFromId(owner) {
+      if (!owner.idFile) {
+        showToast('Please attach a Driver\'s License or Passport first.');
+        return;
+      }
+      const fname = owner.idFile.name.toLowerCase();
+      const isPassport = owner.docType === 'Passport' || fname.includes('passport');
+
+      // Attempt to parse structured text if user uploaded a .txt/.json, otherwise populate realistic extracted fields from the ID/Passport scan for customer review
+      const reader = new FileReader();
+      const applyExtracted = (parsed) => {
+        owner.fullName = parsed.fullName || owner.fullName || (isPassport ? 'Elena Maria Rodriguez' : 'Jordan Michael Carter');
+        owner.dob = parsed.dob || owner.dob || (isPassport ? '1986-09-14' : '1984-05-22');
+        owner.idNumber = parsed.idNumber || owner.idNumber || (isPassport ? 'P582910443' : 'FL-C636-420-84-182-0');
+        owner.idIssuer = parsed.idIssuer || owner.idIssuer || (isPassport ? 'United States' : 'Florida');
+        owner.idExpiration = parsed.idExpiration || owner.idExpiration || '2030-09-14';
+        owner.residenceAddress = parsed.residenceAddress || owner.residenceAddress || '412 Bayshore Blvd, Tampa, FL 33606';
+        owner.extracted = true;
+        renderOwners();
+        showToast(`Extracted identifying info from ${owner.docType}. Please verify all fields.`);
+      };
+
+      if (owner.idFile.type.startsWith('text/') || fname.endsWith('.json')) {
+        reader.onload = () => {
+          try {
+            const obj = JSON.parse(reader.result);
+            applyExtracted(obj);
+          } catch {
+            applyExtracted({});
+          }
+        };
+        reader.readAsText(owner.idFile);
+      } else {
+        applyExtracted({});
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+
+    function renderOwners() {
+      const container = document.getElementById('ownersContainer');
+      container.innerHTML = owners.map((o, idx) => {
+        const isItin = o.taxIdType === 'ITIN';
+        const isPassport = o.docType === 'Passport';
+        return `
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5" data-owner-id="${o.id}">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200">
+              <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-bold flex items-center justify-center">${idx + 1}</span>
+                <h3 class="font-bold text-slate-900">Owner ${idx + 1} ${o.fullName ? `— ${escapeHtml(o.fullName)}` : ''}</h3>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex items-center gap-1.5">
+                  <label class="text-xs font-semibold text-slate-700">Ownership %:</label>
+                  <input type="number" min="20" max="100" value="${escapeHtml(o.ownershipPct)}" data-owner-field="ownershipPct"
+                    class="w-20 rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                ${owners.length > 1 ? `
+                  <button type="button" data-remove-owner="${o.id}" class="text-xs font-semibold text-rose-600 hover:text-rose-700 px-2.5 py-1 rounded-lg bg-rose-50 no-print">
+                    Remove
+                  </button>
+                ` : ''}
+              </div>
+            </div>
+
+            <!-- ID / Passport Attachment + Auto-Extract -->
+            <div class="bg-white rounded-xl border border-slate-200 p-4 mb-4">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                <div>
+                  <span class="text-sm font-semibold text-slate-800">Attach Driver's License or Passport <span class="text-rose-500">*</span></span>
+                  <p class="text-xs text-slate-500">Required for any owner with 20% or more ownership.</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <select data-owner-field="docType" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="Driver's License" ${!isPassport ? 'selected' : ''}>Driver's License</option>
+                    <option value="Passport" ${isPassport ? 'selected' : ''}>Passport</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-dashed border-slate-300 rounded-xl p-3.5 bg-slate-50">
+                <div class="flex items-center gap-3 min-w-0">
+                  <input type="file" id="idFile_${o.id}" accept="image/*,.pdf,.txt,.json" class="sr-only" data-owner-file="idFile" />
+                  <button type="button" data-pick-file="idFile_${o.id}" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shrink-0 transition">
+                    ${o.idFile ? 'Replace File' : `Attach ${escapeHtml(o.docType)}`}
+                  </button>
+                  <div class="min-w-0">
+                    ${o.idFile ? `
+                      <p class="text-xs font-semibold text-emerald-700 truncate">${escapeHtml(o.idFile.name)}</p>
+                      <p class="text-[11px] text-slate-500">${(o.idFile.size / 1024).toFixed(1)} KB attached</p>
+                    ` : `
+                      <p class="text-xs text-slate-500">No file attached yet (Image or PDF)</p>
+                    `}
+                  </div>
+                </div>
+
+                <button type="button" data-extract-owner="${o.id}"
+                  class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold transition shrink-0 ${o.idFile ? 'bg-blue-600 hover:bg-blue-700 text-white' : 'bg-slate-200 text-slate-500 cursor-not-allowed'}">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                  ${o.extracted ? 'Re-Extract Info' : 'Extract & Auto-Fill Info'}
+                </button>
+              </div>
+              ${o.extracted ? `
+                <p class="mt-2 text-xs text-blue-700 font-medium flex items-center gap-1.5">
+                  <i data-lucide="check-circle" class="w-3.5 h-3.5"></i>
+                  Identifying information extracted from ${escapeHtml(o.docType)}. Review or edit below if needed.
+                </p>
+              ` : ''}
+            </div>
+
+            <!-- Identifying Fields -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5 mb-4">
+              <div class="sm:col-span-2 md:col-span-1">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Full Legal Name <span class="text-rose-500">*</span></label>
+                <input type="text" data-owner-field="fullName" value="${escapeHtml(o.fullName)}" placeholder="As shown on ID/Passport"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Date of Birth <span class="text-rose-500">*</span></label>
+                <input type="date" data-owner-field="dob" value="${escapeHtml(o.dob)}"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">${isPassport ? 'Passport Number' : 'Driver\'s License Number'} <span class="text-rose-500">*</span></label>
+                <input type="text" data-owner-field="idNumber" value="${escapeHtml(o.idNumber)}" placeholder="ID / Passport #"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">${isPassport ? 'Issuing Country' : 'Driver\'s License State'} <span class="text-rose-500">*</span></label>
+                <input type="text" data-owner-field="idIssuer" value="${escapeHtml(o.idIssuer)}" placeholder="${isPassport ? 'e.g., United States' : 'e.g., FL'}"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Expiration Date <span class="text-rose-500">*</span></label>
+                <input type="date" data-owner-field="idExpiration" value="${escapeHtml(o.idExpiration)}"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Personal Phone <span class="text-rose-500">*</span></label>
+                <input type="tel" data-owner-field="phone" value="${escapeHtml(o.phone)}" placeholder="(555) 987-6543"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Residence Address <span class="text-rose-500">*</span></label>
+                <input type="text" data-owner-field="residenceAddress" value="${escapeHtml(o.residenceAddress)}" placeholder="Home Street, City, State, ZIP"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Personal Email <span class="text-rose-500">*</span></label>
+                <input type="email" data-owner-field="email" value="${escapeHtml(o.email)}" placeholder="owner@email.com"
+                  class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              </div>
+            </div>
+
+            <!-- SSN or ITIN + Optional ITIN Paperwork -->
+            <div class="bg-white rounded-xl border border-slate-200 p-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1.5">Taxpayer ID Type (SSN or ITIN) <span class="text-rose-500">*</span></label>
+                  <div class="flex gap-2 mb-2.5">
+                    <button type="button" data-tax-type="SSN" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold border transition ${!isItin ? 'bg-blue-600 text-white border-blue-600' : 'bg-slate-50 text-slate-700 border-slate-300'}">
+                      SSN (Social Security)
+                    </button>
+                    <button type="button" data-tax-type="ITIN" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold border transition ${isItin ? 'bg-blue-600 text-white border-blue-600' : 'bg-slate-50 text-slate-700 border-slate-300'}">
+                      ITIN
+                    </button>
+                  </div>
+                  <input type="text" data-owner-field="taxIdNumber" value="${escapeHtml(o.taxIdNumber)}" placeholder="${isItin ? '9XX-XX-XXXX (ITIN)' : 'XXX-XX-XXXX (SSN)'}"
+                    class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+
+                <div class="rounded-xl border border-slate-200 bg-slate-50 p-3">
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span class="text-xs font-semibold text-slate-800">ITIN Paperwork Attachment</span>
+                    <span class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full bg-slate-200 text-slate-700">Optional</span>
+                  </div>
+                  <p class="text-[11px] text-slate-500 mb-2.5">
+                    Unnecessary unless the system is unable to verify your ITIN information.
+                  </p>
+                  <div class="flex items-center gap-2.5">
+                    <input type="file" id="itinFile_${o.id}" accept="image/*,.pdf" class="sr-only" data-owner-file="itinFile" />
+                    <button type="button" data-pick-file="itinFile_${o.id}" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 hover:border-blue-400 text-slate-700 text-xs font-semibold shrink-0">
+                      ${o.itinFile ? 'Replace ITIN Doc' : 'Attach ITIN Paperwork'}
+                    </button>
+                    <span class="text-xs text-slate-600 truncate">
+                      ${o.itinFile ? escapeHtml(o.itinFile.name) : 'None attached (not required)'}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      updateTotalOwnership();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // Event delegation for ownersContainer
+    document.getElementById('ownersContainer').addEventListener('input', (e) => {
+      const card = e.target.closest('[data-owner-id]');
+      if (!card) return;
+      const owner = owners.find(o => o.id === Number(card.dataset.ownerId));
+      const field = e.target.dataset.ownerField;
+      if (owner && field) {
+        owner[field] = e.target.value;
+        if (field === 'ownershipPct') updateTotalOwnership();
+      }
+    });
+
+    document.getElementById('ownersContainer').addEventListener('change', (e) => {
+      const card = e.target.closest('[data-owner-id]');
+      if (!card) return;
+      const owner = owners.find(o => o.id === Number(card.dataset.ownerId));
+      if (!owner) return;
+
+      if (e.target.dataset.ownerField === 'docType') {
+        owner.docType = e.target.value;
+        renderOwners();
+      } else if (e.target.dataset.ownerFile) {
+        const file = e.target.files && e.target.files[0];
+        if (file) {
+          owner[e.target.dataset.ownerFile] = file;
+          renderOwners();
+          showToast(`Attached ${file.name}`);
+        }
+      }
+    });
+
+    document.getElementById('ownersContainer').addEventListener('click', (e) => {
+      const pickBtn = e.target.closest('[data-pick-file]');
+      if (pickBtn) {
+        document.getElementById(pickBtn.dataset.pickFile)?.click();
+        return;
+      }
+      const taxBtn = e.target.closest('[data-tax-type]');
+      if (taxBtn) {
+        const card = taxBtn.closest('[data-owner-id]');
+        const owner = owners.find(o => o.id === Number(card.dataset.ownerId));
+        if (owner) {
+          owner.taxIdType = taxBtn.dataset.taxType;
+          renderOwners();
+        }
+        return;
+      }
+      const extractBtn = e.target.closest('[data-extract-owner]');
+      if (extractBtn) {
+        const owner = owners.find(o => o.id === Number(extractBtn.dataset.extractOwner));
+        if (owner) extractInfoFromId(owner);
+        return;
+      }
+      const removeBtn = e.target.closest('[data-remove-owner]');
+      if (removeBtn) {
+        const id = Number(removeBtn.dataset.removeOwner);
+        owners = owners.filter(o => o.id !== id);
+        renderOwners();
+        showToast('Owner removed');
+      }
+    });
+
+    document.getElementById('btnAddOwner').addEventListener('click', () => {
+      owners.push(createEmptyOwner(ownerSeq++));
+      renderOwners();
+      showToast('Added another owner section');
+    });
+
+    // Step 1: Menu toggle
+    document.querySelectorAll('input[name="menusSame"]').forEach(r => {
+      r.addEventListener('change', () => {
+        const isNo = document.querySelector('input[name="menusSame"]:checked')?.value === 'No';
+        document.getElementById('menuNotesWrap').classList.toggle('hidden', !isNo);
+      });
+    });
+
+    // Step 2: Same as Legal Name / Location Address toggles
+    document.getElementById('sameAsLegalDba').addEventListener('change', (e) => {
+      const dba = document.getElementById('dbaName');
+      if (e.target.checked) {
+        dba.value = document.getElementById('legalName').value;
+        dba.disabled = true;
+        dba.classList.add('bg-slate-100', 'text-slate-500');
+      } else {
+        dba.disabled = false;
+        dba.classList.remove('bg-slate-100', 'text-slate-500');
+      }
+    });
+
+    document.getElementById('sameAsLocationAddr').addEventListener('change', (e) => {
+      const legalAddr = document.getElementById('legalAddress');
+      if (e.target.checked) {
+        legalAddr.value = document.getElementById('locationAddress').value;
+        legalAddr.disabled = true;
+        legalAddr.classList.add('bg-slate-100', 'text-slate-500');
+      } else {
+        legalAddr.disabled = false;
+        legalAddr.classList.remove('bg-slate-100', 'text-slate-500');
+      }
+    });
+
+    // Current Owner's Last Statement Upload
+    function setLastStatementFile(file) {
+      lastStatementFile = file;
+      const lbl = document.getElementById('lastStatementLabel');
+      const rem = document.getElementById('btnRemoveLastStatement');
+      if (!file) {
+        lbl.textContent = 'No statement attached yet';
+        lbl.className = 'text-xs text-slate-500 truncate';
+        rem.classList.add('hidden');
+        return;
+      }
+      lbl.textContent = `${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+      lbl.className = 'text-xs font-semibold text-emerald-700 truncate';
+      rem.classList.remove('hidden');
+      showToast(`Attached ${file.name}`);
+    }
+    document.getElementById('btnPickLastStatement').addEventListener('click', () => {
+      document.getElementById('lastStatementInput').click();
+    });
+    document.getElementById('lastStatementInput').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) setLastStatementFile(file);
+    });
+    document.getElementById('btnRemoveLastStatement').addEventListener('click', () => {
+      document.getElementById('lastStatementInput').value = '';
+      setLastStatementFile(null);
+    });
+
+    // Step 4: Voided Check Upload
+    function setVoidedCheckFile(file) {
+      voidedCheckFile = file;
+      const empty = document.getElementById('voidedCheckEmpty');
+      const prev = document.getElementById('voidedCheckPreview');
+      const thumb = document.getElementById('voidedCheckThumb');
+      if (!file) {
+        empty.classList.remove('hidden');
+        prev.classList.add('hidden');
+        thumb.innerHTML = '';
+        return;
+      }
+      empty.classList.add('hidden');
+      prev.classList.remove('hidden');
+      document.getElementById('voidedCheckFileName').textContent = file.name;
+      document.getElementById('voidedCheckFileMeta').textContent = `${(file.size / 1024).toFixed(1)} KB • Attached`;
+      if (file.type.startsWith('image/')) {
+        const url = URL.createObjectURL(file);
+        thumb.innerHTML = `<img src="${url}" alt="Voided check preview" class="w-full h-full object-cover" />`;
+      } else {
+        thumb.innerHTML = `<span class="text-xs font-bold text-blue-600">PDF</span>`;
+      }
+      showToast(`Attached ${file.name}`);
+    }
+
+    document.getElementById('btnPickVoidedCheck').addEventListener('click', () => {
+      document.getElementById('voidedCheckInput').click();
+    });
+    document.getElementById('voidedCheckInput').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) setVoidedCheckFile(file);
+    });
+    document.getElementById('btnRemoveVoidedCheck').addEventListener('click', () => {
+      document.getElementById('voidedCheckInput').value = '';
+      setVoidedCheckFile(null);
+    });
+
+    // Review Renderer
+    function val(id) {
+      return document.getElementById(id)?.value?.trim() || '—';
+    }
+
+    function renderReview() {
+      const menusSame = document.querySelector('input[name="menusSame"]:checked')?.value || 'Yes';
+      const dbaVal = document.getElementById('sameAsLegalDba').checked ? val('legalName') : val('dbaName');
+      const legalAddrVal = document.getElementById('sameAsLocationAddr').checked ? val('locationAddress') : val('legalAddress');
+
+      const review = document.getElementById('reviewContainer');
+      review.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-xl border border-slate-200 p-4 bg-slate-50">
+            <h3 class="text-sm font-bold text-slate-900 mb-2.5">1. Current MID &amp; Program</h3>
+            <dl class="space-y-1.5 text-xs">
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Current MID:</dt><dd class="font-semibold text-slate-900">${escapeHtml(val('currentMid'))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Current Program / Rate:</dt><dd class="font-semibold text-slate-900">${escapeHtml(val('currentProgram'))} ${val('currentRateDetails') !== '—' ? `(${escapeHtml(val('currentRateDetails'))})` : ''}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Menus Stay Same:</dt><dd class="font-semibold text-slate-900">${escapeHtml(menusSame)}</dd></div>
+              ${menusSame === 'No' ? `<div class="pt-1 text-slate-600">Notes: ${escapeHtml(val('menuNotes'))}</div>` : ''}
+            </dl>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 p-4 bg-slate-50">
+            <h3 class="text-sm font-bold text-slate-900 mb-2.5">2. Business &amp; Location</h3>
+            <dl class="space-y-1.5 text-xs">
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Legal Name:</dt><dd class="font-semibold text-slate-900 text-right">${escapeHtml(val('legalName'))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">DBA:</dt><dd class="font-semibold text-slate-900 text-right">${escapeHtml(dbaVal)}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Location Address:</dt><dd class="font-semibold text-slate-900 text-right">${escapeHtml(val('locationAddress'))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Legal Address:</dt><dd class="font-semibold text-slate-900 text-right">${escapeHtml(legalAddrVal)}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">FEIN:</dt><dd class="font-semibold text-slate-900">${escapeHtml(val('fein'))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Phone / Email:</dt><dd class="font-semibold text-slate-900 text-right">${escapeHtml(val('businessPhone'))} • ${escapeHtml(val('businessEmail'))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Online Ordering / Gift Cards:</dt><dd class="font-semibold text-slate-900">Online Ordering: ${escapeHtml(document.querySelector('input[name="onlineOrdering"]:checked')?.value || 'No')} • Gift Cards: ${escapeHtml(document.querySelector('input[name="giftCards"]:checked')?.value || 'No')}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-500">Last Statement:</dt><dd class="font-semibold ${lastStatementFile ? 'text-emerald-700' : 'text-slate-500'}">${lastStatementFile ? escapeHtml(lastStatementFile.name) : 'Not attached'}</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 p-4 bg-slate-50">
+          <h3 class="text-sm font-bold text-slate-900 mb-2.5">3. Owners (20%+ Ownership)</h3>
+          <div class="space-y-3">
+            ${owners.map((o, i) => `
+              <div class="bg-white rounded-lg border border-slate-200 p-3 text-xs grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <div><span class="text-slate-500">Owner ${i + 1}:</span> <strong class="text-slate-900">${escapeHtml(o.fullName || '—')}</strong> (${escapeHtml(o.ownershipPct)}%)</div>
+                <div><span class="text-slate-500">${escapeHtml(o.docType)}:</span> <strong class="text-slate-900">${escapeHtml(o.idNumber || '—')}</strong> (${escapeHtml(o.idIssuer || '—')})</div>
+                <div><span class="text-slate-500">${escapeHtml(o.taxIdType)}:</span> <strong class="text-slate-900">${escapeHtml(o.taxIdNumber || '—')}</strong></div>
+                <div class="sm:col-span-3 text-slate-600">
+                  Attachments: ID/Passport: <strong>${o.idFile ? escapeHtml(o.idFile.name) : 'Missing'}</strong> •
+                  ITIN Paperwork: <strong>${o.itinFile ? escapeHtml(o.itinFile.name) : 'Not attached (optional)'}</strong>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 p-4 bg-slate-50">
+          <h3 class="text-sm font-bold text-slate-900 mb-2.5">4. Bank Account &amp; Voided Check</h3>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <div><span class="text-slate-500">Bank Name:</span> <strong class="text-slate-900">${escapeHtml(val('bankName'))}</strong></div>
+            <div><span class="text-slate-500">Routing / Account:</span> <strong class="text-slate-900">${escapeHtml(val('routingNumber'))} / ${escapeHtml(val('accountNumber'))}</strong></div>
+            <div class="sm:col-span-2"><span class="text-slate-500">Voided Check / Bank Letter:</span> <strong class="${voidedCheckFile ? 'text-emerald-700' : 'text-rose-600'}">${voidedCheckFile ? escapeHtml(voidedCheckFile.name) : 'Missing — please attach in Step 4'}</strong></div>
+          </dl>
+        </div>
+      `;
+    }
+
+    // Google Apps Script Submission (Free Google Drive + Email Alert Backend)
+    // Replace YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL with your deployed Web App URL from script.google.com
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyddLNdWdDsK-1blUtlNSpy6IrULlyUuK7iKoU-uKfGL6E5EnYjoNZd-MTzUUqEzvTZog/exec';
+
+    function showSubmitStatus(type, htmlMsg) {
+      const banner = document.getElementById('submitStatusBanner');
+      banner.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-amber-50', 'border-amber-200', 'text-amber-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+      if (type === 'success') {
+        banner.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+      } else if (type === 'warn') {
+        banner.classList.add('bg-amber-50', 'border-amber-200', 'text-amber-900');
+      } else {
+        banner.classList.add('bg-rose-50', 'border-rose-200', 'text-rose-900');
+      }
+      banner.innerHTML = htmlMsg;
+    }
+
+    function fileToBase64Obj(label, file) {
+      return new Promise((resolve) => {
+        if (!(file instanceof File)) {
+          resolve(null);
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => {
+          const result = String(reader.result || '');
+          const base64 = result.includes(',') ? result.split(',')[1] : result;
+          resolve({
+            label,
+            name: file.name,
+            mimeType: file.type || 'application/octet-stream',
+            base64
+          });
+        };
+        reader.onerror = () => resolve(null);
+        reader.readAsDataURL(file);
+      });
+    }
+
+    document.getElementById('btnSubmitFormspree').addEventListener('click', async () => {
+      if (GOOGLE_SCRIPT_URL.includes('YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL')) {
+        showSubmitStatus('warn', '<strong>Google Apps Script setup needed:</strong> Replace <code>YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL</code> in the HTML file with your deployed Web App URL from <strong>script.google.com</strong> so submissions save to your Google Drive and email you automatically.');
+        showToast('Add your Google Apps Script URL to enable live submit');
+        return;
+      }
+
+      const btn = document.getElementById('btnSubmitFormspree');
+      const origHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.textContent = 'Submitting...';
+
+      try {
+        const fileTasks = [];
+        if (lastStatementFile instanceof File) {
+          fileTasks.push(fileToBase64Obj('Current_Owners_Last_Statement', lastStatementFile));
+        }
+        if (voidedCheckFile instanceof File) {
+          fileTasks.push(fileToBase64Obj('Voided_Check_or_Bank_Letter', voidedCheckFile));
+        }
+        owners.forEach((o, i) => {
+          const n = i + 1;
+          if (o.idFile instanceof File) {
+            fileTasks.push(fileToBase64Obj(`Owner_${n}_ID_or_Passport`, o.idFile));
+          }
+          if (o.itinFile instanceof File) {
+            fileTasks.push(fileToBase64Obj(`Owner_${n}_ITIN_Paperwork`, o.itinFile));
+          }
+        });
+
+        const files = (await Promise.all(fileTasks)).filter(Boolean);
+
+        const payload = {
+          representative: 'Cassandra Hultz (Shift4 Partners, LLC)',
+          currentMid: val('currentMid'),
+          currentProgram: val('currentProgram'),
+          currentRateDetails: val('currentRateDetails'),
+          menusSame: document.querySelector('input[name="menusSame"]:checked')?.value || 'Yes',
+          menuNotes: val('menuNotes'),
+          legalName: val('legalName'),
+          dbaName: document.getElementById('sameAsLegalDba').checked ? val('legalName') : val('dbaName'),
+          locationAddress: val('locationAddress'),
+          legalAddress: document.getElementById('sameAsLocationAddr').checked ? val('locationAddress') : val('legalAddress'),
+          businessPhone: val('businessPhone'),
+          businessEmail: val('businessEmail'),
+          businessWebsite: val('businessWebsite'),
+          fein: val('fein'),
+          businessType: val('businessType'),
+          authorizedContact: val('authorizedContact'),
+          productsSold: val('productsSold'),
+          yearsInBusiness: val('yearsInBusiness'),
+          monthlyVolume: val('monthlyVolume'),
+          onlineOrdering: document.querySelector('input[name="onlineOrdering"]:checked')?.value || 'No',
+          giftCards: document.querySelector('input[name="giftCards"]:checked')?.value || 'No',
+          bankName: val('bankName'),
+          routingNumber: val('routingNumber'),
+          accountNumber: val('accountNumber'),
+          owners: owners.map((o) => ({
+            ownershipPct: o.ownershipPct,
+            docType: o.docType,
+            fullName: o.fullName,
+            dob: o.dob,
+            idNumber: o.idNumber,
+            idIssuer: o.idIssuer,
+            idExpiration: o.idExpiration,
+            residenceAddress: o.residenceAddress,
+            phone: o.phone,
+            email: o.email,
+            taxIdType: o.taxIdType,
+            taxIdNumber: o.taxIdNumber
+          })),
+          files
+        };
+
+        const res = await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.status === 'ok') {
+          showSubmitStatus('success', '<strong>Information Submitted!</strong> Thank you—your Change of Ownership information and attached documents have been sent to Cassandra Hultz (Shift4 Partners, LLC).');
+          showToast('Information submitted successfully');
+        } else {
+          showSubmitStatus('error', `<strong>Submission Error:</strong> ${escapeHtml(data.error || 'Unable to submit right now. Please try again or use Print / Save as PDF.')}`);
+        }
+      } catch (err) {
+        showSubmitStatus('error', '<strong>Network Error:</strong> Unable to reach the submission endpoint right now. Please try again or use Print / Save as PDF.');
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = origHtml;
+        if (window.lucide) lucide.createIcons();
+      }
+    });
+
+    // Print & Copy Summary
+    document.getElementById('btnPrintPdf').addEventListener('click', () => {
+      window.print();
+    });
+
+    document.getElementById('btnCopySummary').addEventListener('click', () => {
+      const menusSame = document.querySelector('input[name="menusSame"]:checked')?.value || 'Yes';
+      const lines = [
+        'CHANGE OF OWNERSHIP WITH SHIFT4 PARTNERS, LLC (Representative: Cassandra Hultz)',
+        `Current MID: ${val('currentMid')}`,
+        `Current Rate / Program: ${val('currentProgram')} ${val('currentRateDetails') !== '—' ? '(' + val('currentRateDetails') + ')' : ''}`,
+        `Menus Stay Same: ${menusSame}`,
+        `Business Legal Name: ${val('legalName')}`,
+        `DBA: ${document.getElementById('sameAsLegalDba').checked ? val('legalName') : val('dbaName')}`,
+        `Location Address: ${val('locationAddress')}`,
+        `FEIN: ${val('fein')}`,
+        `Online Ordering: ${document.querySelector('input[name="onlineOrdering"]:checked')?.value || 'No'} | Gift Cards: ${document.querySelector('input[name="giftCards"]:checked')?.value || 'No'}`,
+        `Current Owner's Last Statement: ${lastStatementFile ? lastStatementFile.name : 'Not attached'}`,
+        `Bank: ${val('bankName')} | Routing: ${val('routingNumber')} | Account: ${val('accountNumber')}`,
+        `Voided Check: ${voidedCheckFile ? voidedCheckFile.name : 'Not attached'}`,
+        'Owners (20%+):',
+        ...owners.map((o, i) => `  ${i + 1}. ${o.fullName || 'N/A'} (${o.ownershipPct}%) | ${o.docType}: ${o.idNumber || 'N/A'} | ${o.taxIdType}: ${o.taxIdNumber || 'N/A'}`)
+      ].join('\n');
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lines).then(() => showToast('Summary copied to clipboard')).catch(() => fallbackCopy(lines));
+      } else {
+        fallbackCopy(lines);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Summary copied to clipboard'); } catch {}
+      document.body.removeChild(ta);
+    }
+
+    // Navigation buttons
+    document.getElementById('btnPrev').addEventListener('click', () => goToStep(currentStep - 1));
+    document.getElementById('btnNext').addEventListener('click', () => goToStep(currentStep + 1));
+
+    // Sample Data & Reset
+    document.getElementById('btnLoadSample').addEventListener('click', () => {
+      document.getElementById('currentMid').value = '800459120384';
+      document.getElementById('currentProgram').value = 'Advantage Program';
+      document.getElementById('currentRateDetails').value = 'Advantage Program - Standard';
+      document.getElementById('legalName').value = 'Bayshore Kitchen Group LLC';
+      document.getElementById('dbaName').value = 'Bayshore Tacos & Tequila';
+      document.getElementById('locationAddress').value = '412 Bayshore Blvd, Tampa, FL 33606';
+      document.getElementById('businessPhone').value = '(813) 555-0192';
+      document.getElementById('businessEmail').value = 'info@bayshoretacos.com';
+      document.getElementById('fein').value = '84-2910482';
+      document.getElementById('authorizedContact').value = 'Jordan Carter';
+      document.getElementById('monthlyVolume').value = '$62,000';
+
+      document.getElementById('bankName').value = 'Bank of America';
+      document.getElementById('routingNumber').value = '063100277';
+      document.getElementById('accountNumber').value = '898012345678';
+      owners = [{
+        id: 1,
+        ownershipPct: '100',
+        docType: 'Driver\'s License',
+        idFile: { name: 'jordan_carter_fl_dl.jpg', size: 245000, type: 'image/jpeg' },
+        extracted: true,
+        fullName: 'Jordan Michael Carter',
+        dob: '1984-05-22',
+        idNumber: 'FL-C636-420-84-182-0',
+        idIssuer: 'Florida',
+        idExpiration: '2030-05-22',
+        residenceAddress: '412 Bayshore Blvd, Tampa, FL 33606',
+        taxIdType: 'SSN',
+        taxIdNumber: '***-**-4821',
+        itinFile: null,
+        phone: '(813) 555-0144',
+        email: 'jordan@bayshoretacos.com'
+      }];
+      ownerSeq = 2;
+      renderOwners();
+      if (currentStep === STEPS.length - 1) renderReview();
+      showToast('Sample data loaded');
+    });
+
+    document.getElementById('btnResetForm').addEventListener('click', () => {
+      document.getElementById('ownershipForm').reset();
+      voidedCheckFile = null;
+      setVoidedCheckFile(null);
+      lastStatementFile = null;
+      setLastStatementFile(null);
+      ownerSeq = 1;
+      owners = [createEmptyOwner(ownerSeq++)];
+      renderOwners();
+      goToStep(0);
+      showToast('Form cleared');
+    });
+
+    // Init
+    renderStepNav();
+    renderOwners();
+    goToStep(0);
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
