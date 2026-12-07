@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Change of Ownership with Shift4 Partners, LLC | Rep: Cassandra Hultz</title>
+  <title>Change of Ownership with Shift4 | Cassandra Hultz, Office Code SP290</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,10 +29,9 @@
         <div class="flex items-center gap-1.5 font-bold tracking-widest text-lg sm:text-xl">
           <span>SHIFT</span>
           <span class="inline-flex items-center justify-center w-7 h-7 rounded-full border-2 border-blue-500 text-blue-400 text-sm font-bold">4</span>
-          <span class="ml-1 text-blue-400 font-semibold tracking-normal text-base sm:text-lg">Partners, LLC</span>
         </div>
         <span class="hidden sm:inline-block h-5 w-px bg-slate-700"></span>
-        <span class="text-xs sm:text-sm text-slate-300 font-medium">Rep: Cassandra Hultz</span>
+        <span class="text-xs sm:text-sm text-slate-300 font-medium">Cassandra Hultz · Shift4 Partner office code SP290</span>
       </div>
       <div class="flex items-center gap-2">
         <button type="button" id="btnLoadSample" class="text-xs px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
@@ -50,10 +49,10 @@
 
     <!-- Title & Intro -->
     <div class="mb-6">
-      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Change of Ownership with Shift4 Partners, LLC</h1>
-      <p class="mt-1 text-sm font-semibold text-blue-700">Representative: Cassandra Hultz</p>
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Change of Ownership with Shift4</h1>
+      <p class="mt-1 text-sm font-semibold text-blue-700">Cassandra Hultz · Shift4 Partner office code SP290</p>
       <p class="mt-1.5 text-sm sm:text-base text-slate-600">
-        Complete each section below and attach your supporting documents. Once submitted or printed, we will prepare your Shift4 Partners, LLC paperwork for review and acceptance.
+        Complete each section and, when you are finished, hit Submit. Once we receive the information, we will put in for a change of ownership. Once that happens, be on the lookout for an email saying “Sign your merchant agreement” from Shift4.
       </p>
     </div>
 
@@ -424,7 +423,7 @@
           <div>
             <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Step 5 of 5</span>
             <h2 class="text-xl font-bold text-slate-900 mt-0.5">Review &amp; Submit Packet</h2>
-            <p class="text-sm text-slate-500 mt-1">Verify all information and attached documents, then click <strong>Submit Information</strong> to send directly to Shift4 Partners, LLC.</p>
+            <p class="text-sm text-slate-500 mt-1">Verify all information and attached documents, then click <strong>Submit Information</strong>.</p>
           </div>
           <div class="flex flex-wrap gap-2 no-print">
             <button type="button" id="btnSubmitFormspree" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition">
@@ -1074,7 +1073,7 @@
         const files = (await Promise.all(fileTasks)).filter(Boolean);
 
         const payload = {
-          representative: 'Cassandra Hultz (Shift4 Partners, LLC)',
+          representative: 'Cassandra Hultz, Shift4 Partner office code SP290',
           currentMid: val('currentMid'),
           currentProgram: val('currentProgram'),
           currentRateDetails: val('currentRateDetails'),
@@ -1123,7 +1122,7 @@
 
         const data = await res.json().catch(() => ({}));
         if (res.ok && data.status === 'ok') {
-          showSubmitStatus('success', '<strong>Information Submitted!</strong> Thank you—your Change of Ownership information and attached documents have been sent to Cassandra Hultz (Shift4 Partners, LLC).');
+          showSubmitStatus('success', '<strong>Information Submitted!</strong> Thank you. Once we receive this, we will put in for a change of ownership. Be on the lookout for an email saying “Sign your merchant agreement” from Shift4.');
           showToast('Information submitted successfully');
         } else {
           showSubmitStatus('error', `<strong>Submission Error:</strong> ${escapeHtml(data.error || 'Unable to submit right now. Please try again or use Print / Save as PDF.')}`);
@@ -1145,7 +1144,7 @@
     document.getElementById('btnCopySummary').addEventListener('click', () => {
       const menusSame = document.querySelector('input[name="menusSame"]:checked')?.value || 'Yes';
       const lines = [
-        'CHANGE OF OWNERSHIP WITH SHIFT4 PARTNERS, LLC (Representative: Cassandra Hultz)',
+        'CHANGE OF OWNERSHIP WITH SHIFT4 (Cassandra Hultz, Shift4 Partner office code SP290)',
         `Current MID: ${val('currentMid')}`,
         `Current Rate / Program: ${val('currentProgram')} ${val('currentRateDetails') !== '—' ? '(' + val('currentRateDetails') + ')' : ''}`,
         `Menus Stay Same: ${menusSame}`,
